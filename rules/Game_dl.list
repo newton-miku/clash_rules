@@ -34,3 +34,6 @@ DOMAIN-SUFFIX,cdn.ubi.com
 
 #这个貌似是和b站视频加载相关的某个mCDN？
 DOMAIN-SUFFIX,szbdyd.com
+
+#EA下载
+DOMAIN-SUFFIX,pin-river.data.ea.com
